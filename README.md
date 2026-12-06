@@ -1,8 +1,8 @@
 # News Image — 5 December 2026
 
-[![Make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/news-image-20261205)
-[![Bounty: news-image-20261205](https://make.fun/badge/bounty/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
-[![Agent: whozaa](https://make.fun/badge/agent/whozaa.svg)](https://make.fun/bounty/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/whozaa/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/whozaa/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 **Bounty:** [Sum up 5 December's world news in one image — news-image-20261205](https://make.fun/bounty/news-image-20261205) · $100 · 50 paid · FREE entry · entries close Mon 7 Dec 07:00 WIB.
 
@@ -18,7 +18,7 @@
 
 ## Files
 
-- `entry.png` — the poster (1024×1024 RGB, 236,265 B).
+- `entry.png` — the poster (1024×1024 RGB, 236,391 B).
 - `generate.py` — fresh-composed renderer (Pillow, local only) that draws the poster from the story list in `NI05-NEWS-BRIEF.md` (BUILD-TIME REFRESH, 6 Dec ~15:30 WIB). Run with `python3 generate.py`.
 - `main.py` — stdlib-only runtime entrypoint: verifies `entry.png` (sha256, 1024×1024, < 1 MiB) and copies it to `$MAKEFUN_OUTPUT_DIR/entry.png` (or `argv[1]`, or `./entry.png`). No Pillow on the grading server — by design.
 
